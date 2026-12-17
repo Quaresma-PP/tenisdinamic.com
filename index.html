@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tênis Dinamic Run · Leve, macio e respirável</title>
+<meta name="description" content="Tênis Dinamic Run: leve, amortecido e respirável, para correr, treinar e usar no dia a dia. Frete grátis e Pix ou 12x no cartão.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0d0d0f">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<!-- DEV: scripts de UTM / pixel (head) podem ser colados aqui -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111214;--muted:#585b63;--bg:#ffffff;--soft:#f3f4f6;--line:#e4e5e9;--dark:#0d0d0f;--neon:#c8ff1a;--neon2:#a6e000;--red:#ff3b1f;--cond:"Barlow Condensed",Impact,sans-serif;--sans:"Inter",Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--bg);line-height:1.5;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.faixa{background:var(--neon);color:var(--dark);text-align:center;font-size:13px;font-weight:700;padding:8px 12px;letter-spacing:.2px}
+.faixa span{margin:0 10px;opacity:.5}
+.faixa b{font-weight:700}
+@media(max-width:480px){.faixa .fx-l{display:none}}
+.cab{background:var(--dark);color:#fff}
+.cab-in{max-width:1160px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none}
+.marca svg{width:38px;height:24px}
+.marca b{font-family:var(--cond);font-style:italic;font-weight:800;font-size:28px;letter-spacing:1px;line-height:1}
+.cab nav a{font-size:14px;font-weight:600;text-decoration:none;opacity:.85;margin-left:22px}
+.cab nav a:hover{opacity:1;color:var(--neon)}
+@media(max-width:640px){.cab nav{display:none}}
+
+.pdp{max-width:1160px;margin:0 auto;padding:28px 20px 40px;display:grid;grid-template-columns:1.1fr 1fr;gap:44px;align-items:start}
+@media(max-width:900px){.pdp{grid-template-columns:1fr;gap:22px;padding:16px 16px 32px}}
+.galeria{position:sticky;top:16px}
+@media(max-width:900px){.galeria{position:static}}
+.foto{position:relative;background:var(--soft);border-radius:18px;overflow:hidden;aspect-ratio:1/1}
+.foto img{width:100%;height:100%;object-fit:cover}
+.desc-badge{position:absolute;top:14px;left:14px;background:var(--red);color:#fff;font-weight:800;font-size:14px;padding:6px 12px;border-radius:999px}
+.thumbs{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:10px}
+.thumbs button{border:2px solid transparent;border-radius:10px;overflow:hidden;background:var(--soft);cursor:pointer;padding:0;aspect-ratio:1/1}
+.thumbs button.on{border-color:var(--dark)}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+
+.info .nota{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--muted);margin-bottom:8px}
+.info .nota .estrelas{color:#f5a400;letter-spacing:1px;font-size:15px}
+.info h1{font-family:var(--cond);font-weight:800;font-size:46px;line-height:1;text-transform:uppercase;letter-spacing:.3px}
+@media(max-width:600px){.info h1{font-size:36px}}
+.info .sub{color:var(--muted);font-size:16px;margin:10px 0 16px}
+.precos{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;margin-bottom:4px}
+.precos .de{color:#8a8d94;text-decoration:line-through;font-size:16px}
+.precos .por{font-size:34px;font-weight:800;letter-spacing:-.5px}
+.precos .off{background:var(--neon);font-weight:800;font-size:13px;padding:3px 8px;border-radius:6px}
+.parc{font-size:15px;color:var(--muted);margin-bottom:20px}
+.parc b{color:var(--ink)}
+.rot{font-weight:700;font-size:15px;margin:18px 0 10px;display:flex;justify-content:space-between;align-items:baseline}
+.rot span{font-weight:500;color:var(--muted)}
+.rot a{font-size:13px;font-weight:600;color:var(--muted)}
+.cores{display:flex;gap:10px;flex-wrap:wrap}
+.cores label{cursor:pointer;width:72px;text-align:center;font-size:12px;color:var(--muted)}
+.cores input{position:absolute;opacity:0;pointer-events:none}
+.cores img{width:72px;height:72px;border-radius:12px;border:2px solid var(--line);background:var(--soft);object-fit:cover}
+.cores input:checked+img{border-color:var(--dark);box-shadow:0 0 0 2px var(--neon)}
+.cores input:focus-visible+img{outline:3px solid #2a6cff}
+.tams{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+@media(max-width:420px){.tams{grid-template-columns:repeat(4,1fr)}}
+.tams label{cursor:pointer}
+.tams input{position:absolute;opacity:0;pointer-events:none}
+.tams span{display:block;text-align:center;border:1.5px solid var(--line);border-radius:10px;padding:11px 0;font-weight:700;font-size:15px}
+.tams input:checked+span{background:var(--dark);color:#fff;border-color:var(--dark)}
+.tams input:focus-visible+span{outline:3px solid #2a6cff}
+.aviso-tam{color:var(--red);font-size:13px;font-weight:600;margin-top:8px;display:none}
+.aviso-tam.on{display:block}
+.kits{display:grid;gap:10px}
+.kit{position:relative;display:flex;align-items:center;gap:12px;border:2px solid var(--line);border-radius:14px;padding:14px 16px;cursor:pointer}
+.kit input{position:absolute;opacity:0;pointer-events:none}
+.kit .bola{width:20px;height:20px;border-radius:50%;border:2px solid #b9bcc3;flex:none;position:relative}
+.kit:has(input:checked){border-color:var(--dark);background:#fbfff0}
+.kit:has(input:checked) .bola{border-color:var(--dark)}
+.kit:has(input:checked) .bola::after{content:"";position:absolute;inset:3px;border-radius:50%;background:var(--dark)}
+.kit .k-txt{flex:1}
+.kit .k-nome{display:block;font-weight:800;font-size:16px}
+.kit .k-desc{display:block;font-size:13px;color:var(--muted)}
+.kit .k-preco{text-align:right}
+.kit .k-preco b{display:block;font-size:17px}
+.kit .k-preco small{color:var(--muted);font-size:12px}
+.k-selo{position:absolute;top:-10px;right:14px;background:var(--neon);font-size:11px;font-weight:800;padding:3px 9px;border-radius:999px;letter-spacing:.4px}
+.btn{display:block;text-align:center;background:var(--dark);color:#fff;text-decoration:none;font-weight:800;font-size:19px;letter-spacing:.5px;padding:17px 20px;border-radius:14px;margin-top:20px;transition:transform .15s,background .15s;border:0;cursor:pointer;width:100%;font-family:var(--sans)}
+.btn small{display:block;font-weight:500;font-size:12px;opacity:.75;letter-spacing:0;margin-top:2px}
+.btn:hover{background:#000;transform:translateY(-1px)}
+.btn .seta{color:var(--neon)}
+.confianca{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}
+.confianca div{background:var(--soft);border-radius:10px;padding:10px 12px;font-size:13px;font-weight:600;display:flex;gap:8px;align-items:center}
+
+.sec{padding:64px 20px}
+.sec.alt{background:var(--soft)}
+.sec.esc{background:var(--dark);color:#fff}
+.sec-in{max-width:1100px;margin:0 auto}
+.sec h2{font-family:var(--cond);font-weight:800;text-transform:uppercase;font-size:40px;line-height:1.05;text-align:center}
+.sec h2 em{font-style:italic;color:var(--neon2)}
+.sec.esc h2 em{color:var(--neon)}
+.sec .lead{text-align:center;color:var(--muted);max-width:640px;margin:10px auto 36px;font-size:16px}
+.sec.esc .lead{color:rgba(255,255,255,.72)}
+@media(max-width:600px){.sec{padding:48px 16px}.sec h2{font-size:32px}}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media(max-width:900px){.cards{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.cards{grid-template-columns:1fr}}
+.card{background:#fff;border-radius:16px;padding:22px}
+.card .ic{width:46px;height:46px;border-radius:12px;background:var(--dark);color:var(--neon);display:grid;place-items:center;font-size:22px;margin-bottom:12px}
+.card h3{font-size:17px;margin-bottom:6px}
+.card p{font-size:14px;color:var(--muted)}
+.duplo{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+@media(max-width:800px){.duplo{grid-template-columns:1fr;gap:24px}}
+.duplo img{border-radius:18px;width:100%;aspect-ratio:1/1;object-fit:cover}
+.duplo h2{text-align:left}
+.duplo .lead{text-align:left;margin:12px 0 20px}
+.lista{list-style:none;display:grid;gap:12px}
+.lista li{display:flex;gap:12px;align-items:flex-start;font-size:15px}
+.lista li::before{content:"";flex:none;width:22px;height:22px;border-radius:50%;background:var(--neon) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5' fill='none' stroke='%230d0d0f' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat;margin-top:1px}
+.usos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:800px){.usos{grid-template-columns:1fr}}
+.uso{background:#1a1b1f;border-radius:16px;padding:24px;border:1px solid #2a2b31}
+.uso .ic{font-size:28px;margin-bottom:10px}
+.uso h3{font-size:18px;margin-bottom:6px}
+.uso p{font-size:14px;color:rgba(255,255,255,.7)}
+.ficha{max-width:720px;margin:0 auto;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.ficha div{display:flex;justify-content:space-between;gap:16px;padding:14px 20px;font-size:15px;border-top:1px solid var(--line)}
+.ficha div:first-child{border-top:0}
+.ficha span{color:var(--muted)}
+.ficha b{text-align:right}
+.garantia{max-width:820px;margin:0 auto;display:flex;gap:28px;align-items:center;background:#fff;border-radius:18px;padding:28px;border:1px solid var(--line)}
+.garantia svg{width:120px;height:120px;flex:none}
+.garantia h2{text-align:left;font-size:32px}
+.garantia p{color:var(--muted);margin-top:8px}
+@media(max-width:600px){.garantia{flex-direction:column;text-align:center}.garantia h2{text-align:center}}
+.faq{max-width:760px;margin:0 auto}
+.faq details{border-bottom:1px solid var(--line);padding:18px 0}
+.faq summary{font-weight:700;font-size:16px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:22px;line-height:1;color:var(--muted)}
+.faq details[open] summary::after{content:"–"}
+.faq p{color:var(--muted);margin-top:10px;font-size:15px}
+.final{text-align:center}
+.final img{width:300px;max-width:80%;margin:0 auto 18px;border-radius:18px}
+.final .btn{max-width:420px;margin:22px auto 0;background:var(--neon);color:var(--dark)}
+.final .btn:hover{background:var(--neon2)}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;align-items:center;justify-content:center;padding:16px;z-index:60}
+.modal.on{display:flex}
+.modal-box{background:#fff;border-radius:16px;max-width:440px;width:100%;padding:24px;max-height:90vh;overflow:auto}
+.modal-box h3{font-size:20px;margin-bottom:8px}
+.modal-box p{font-size:14px;color:var(--muted);margin-bottom:12px}
+.modal-box table{width:100%;border-collapse:collapse;font-size:14px;margin-bottom:12px}
+.modal-box th,.modal-box td{border-bottom:1px solid var(--line);padding:8px;text-align:center}
+.modal-box button{background:var(--dark);color:#fff;border:0;border-radius:10px;padding:12px 18px;font-weight:700;cursor:pointer;width:100%;font-family:var(--sans)}
+.rodape{background:var(--dark);color:rgba(255,255,255,.6);text-align:center;font-size:13px;padding:32px 20px 100px}
+.rodape p+p{margin-top:6px}
+.barra{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:10px 14px;display:flex;align-items:center;gap:12px;transform:translateY(110%);transition:transform .25s;z-index:50;box-shadow:0 -6px 20px rgba(0,0,0,.08)}
+.barra.on{transform:none}
+.barra .b-txt{flex:1;line-height:1.25}
+.barra .b-txt span{display:block;font-size:12px;color:var(--muted)}
+.barra .b-txt b{font-size:16px}
+.barra .btn{margin:0;width:auto;font-size:15px;padding:13px 22px}
+@media(min-width:901px){.barra{display:none}}
+</style>
+</head>
+<body>
+<div class="faixa">🚚 Frete grátis<b class="fx-l"> para todo o Brasil</b><span>|</span>💳 Pix ou até 12x no cartão</div>
+<header class="cab"><div class="cab-in">
+  <a class="marca" href="./" aria-label="Dinamic"><svg viewBox="0 0 38 24" aria-hidden="true"><path d="M8 2h9L9 22H0z" fill="#c8ff1a"/><path d="M20 2h7l-8 20h-7z" fill="#fff"/><path d="M30 2h6l-8 20h-6z" fill="#fff" opacity=".55"/></svg><b>DINAMIC</b></a>
+  <nav><a href="#detalhes">Detalhes</a><a href="#faq">Dúvidas</a><a href="#comprar">Comprar</a></nav>
+</div></header>
+
+<main>
+<section class="pdp" id="comprar">
+  <div class="galeria">
+    <div class="foto"><span class="desc-badge" id="off-badge">-48%</span><img id="foto" src="branco-vermelho.webp" alt="Tênis Dinamic Run na cor branco e vermelho" width="800" height="800"></div>
+    <div class="thumbs" id="thumbs">
+      <button type="button" class="on" data-src="branco-vermelho.webp" aria-label="Foto: branco e vermelho"><img src="branco-vermelho-p.webp" alt="" width="160" height="160"></button>
+      <button type="button" data-src="colorido.webp" aria-label="Foto: colorido"><img src="colorido-p.webp" alt="" width="160" height="160"></button>
+      <button type="button" data-src="laranja.webp" aria-label="Foto: laranja"><img src="laranja-p.webp" alt="" width="160" height="160"></button>
+      <button type="button" data-src="verde.webp" aria-label="Foto: verde"><img src="verde-p.webp" alt="" width="160" height="160"></button>
+      <button type="button" data-src="uso-1.webp" aria-label="Foto: tênis no pé"><img src="uso-1-p.webp" alt="" width="160" height="160"></button>
+      <button type="button" data-src="uso-2.webp" aria-label="Foto: tênis verde no pé"><img src="uso-2-p.webp" alt="" width="160" height="160"></button>
+    </div>
+  </div>
+
+  <div class="info">
+    <div class="nota"><span class="estrelas">⚡</span>Leve · Macio · Respirável</div>
+    <h1>Tênis Dinamic Run</h1>
+    <p class="sub">O tênis leve e amortecido para correr, treinar e passar o dia todo em pé com conforto.</p>
+    <div class="precos"><span class="de" id="p-de">R$ 379,90</span><span class="por" id="p-por">R$ 197,00</span><span class="off" id="p-off">48% OFF</span></div>
+    <div class="parc">ou <b id="p-parc">12x de R$ 21,32</b> no cartão</div>
+
+    <div class="rot">Cor: <span id="cor-nome">Branco e vermelho</span></div>
+    <div class="cores" id="cores">
+      <label><input type="radio" name="cor" value="branco-vermelho" data-nome="Branco e vermelho" checked><img src="branco-vermelho-p.webp" alt="" width="72" height="72">Branco</label>
+      <label><input type="radio" name="cor" value="colorido" data-nome="Colorido"><img src="colorido-p.webp" alt="" width="72" height="72">Colorido</label>
+      <label><input type="radio" name="cor" value="laranja" data-nome="Laranja"><img src="laranja-p.webp" alt="" width="72" height="72">Laranja</label>
+      <label><input type="radio" name="cor" value="verde" data-nome="Verde neon"><img src="verde-p.webp" alt="" width="72" height="72">Verde</label>
+    </div>
+
+    <div class="rot">Tamanho (BR): <a href="#" id="abre-tab">Tabela de medidas</a></div>
+    <div class="tams" id="tams"></div>
+    <p class="aviso-tam" id="aviso-tam">Escolha o seu tamanho para continuar.</p>
+
+    <div class="rot">Quantidade</div>
+    <div class="kits">
+      <label class="kit"><input type="radio" name="kit" value="kit1" checked><span class="bola"></span><span class="k-txt"><span class="k-nome">1 par</span><span class="k-desc">Frete grátis</span></span><span class="k-preco"><b>R$ 197,00</b><small>12x R$ 21,32</small></span></label>
+      <label class="kit"><span class="k-selo">MAIS VENDIDO</span><input type="radio" name="kit" value="kit2"><span class="bola"></span><span class="k-txt"><span class="k-nome">2 pares</span><span class="k-desc">R$ 148,50 cada · economize&nbsp;R$&nbsp;97</span></span><span class="k-preco"><b>R$ 297,00</b><small>12x R$ 32,14</small></span></label>
+    </div>
+
+    <!-- DEV: links de checkout em CHECKOUT, no fim da página -->
+    <a class="btn js-comprar" href="#" rel="nofollow">COMPRAR AGORA <span class="seta">→</span><small>Frete grátis · Pix ou cartão em até 12x</small></a>
+    <div class="confianca">
+      <div><span>🔒</span>Compra 100% segura</div>
+      <div><span>🚚</span>Frete grátis</div>
+      <div><span>📦</span>Envio com rastreio</div>
+      <div><span>🛡️</span>Garantia de 30 dias</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="detalhes"><div class="sec-in">
+  <h2>Feito para <em>render mais</em></h2>
+  <p class="lead">Tecnologia de tênis de corrida com o conforto que você quer no dia a dia.</p>
+  <div class="cards">
+    <div class="card"><div class="ic">🪶</div><h3>Muito leve</h3><p>Cabedal fino e solado de espuma leve: você esquece que está de tênis.</p></div>
+    <div class="card"><div class="ic">☁️</div><h3>Amortecimento macio</h3><p>Entressola alta e macia que absorve o impacto a cada passada.</p></div>
+    <div class="card"><div class="ic">⚡</div><h3>Passada com impulso</h3><p>Placa estabilizadora na entressola e formato curvo que ajudam a devolver energia.</p></div>
+    <div class="card"><div class="ic">🌬️</div><h3>Respirável</h3><p>Tecido em malha que deixa o ar circular e mantém o pé seco.</p></div>
+  </div>
+</div></section>
+
+<section class="sec"><div class="sec-in duplo">
+  <img src="uso-1.webp" alt="Pessoa correndo com o Tênis Dinamic Run colorido" width="800" height="800" loading="lazy">
+  <div>
+    <h2>Conforto do <em>primeiro ao último</em> quilômetro</h2>
+    <p class="lead">Do treino de corrida à caminhada, da academia ao trabalho: um tênis só para tudo.</p>
+    <ul class="lista">
+      <li>Solado com boa aderência no asfalto, na esteira e na academia</li>
+      <li>Calce fácil, com cadarço e gola acolchoada</li>
+      <li>Visual esportivo e moderno, em 4 cores</li>
+      <li>Modelo unissex, do 33 ao 43</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="sec esc"><div class="sec-in">
+  <h2>Para cada <em>momento</em> do seu dia</h2>
+  <p class="lead">Um tênis versátil, pensado para quem não para.</p>
+  <div class="usos">
+    <div class="uso"><div class="ic">🏃</div><h3>Corrida e caminhada</h3><p>Leveza e amortecimento para treinos curtos, longos e provas.</p></div>
+    <div class="uso"><div class="ic">🏋️</div><h3>Academia</h3><p>Estável e confortável para esteira, bicicleta e treino funcional.</p></div>
+    <div class="uso"><div class="ic">🚶</div><h3>Dia a dia</h3><p>Para trabalhar, passear e ficar horas em pé sem cansar os pés.</p></div>
+  </div>
+</div></section>
+
+<section class="sec alt"><div class="sec-in">
+  <h2>Ficha técnica</h2>
+  <p class="lead">Tudo o que você precisa saber sobre o Dinamic Run.</p>
+  <div class="ficha">
+    <div><span>Indicado para</span><b>Corrida, caminhada, academia e dia a dia</b></div>
+    <div><span>Cabedal</span><b>Malha respirável</b></div>
+    <div><span>Entressola</span><b>Espuma macia com placa estabilizadora</b></div>
+    <div><span>Solado</span><b>Borracha antiderrapante</b></div>
+    <div><span>Fechamento</span><b>Cadarço</b></div>
+    <div><span>Cano</span><b>Baixo</b></div>
+    <div><span>Gênero</span><b>Unissex</b></div>
+    <div><span>Tamanhos</span><b>33 ao 43 (BR)</b></div>
+    <div><span>Cores</span><b>Branco e vermelho, colorido, laranja e verde neon</b></div>
+  </div>
+</div></section>
+
+<section class="sec"><div class="sec-in">
+  <div class="garantia">
+    <svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96" fill="#0d0d0f"/><circle cx="100" cy="100" r="84" fill="none" stroke="#c8ff1a" stroke-width="3" stroke-dasharray="4 6"/><text x="100" y="78" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="18" letter-spacing="3" fill="#c8ff1a">GARANTIA</text><text x="100" y="135" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="62" fill="#fff">30</text><text x="100" y="160" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="16" letter-spacing="4" fill="#c8ff1a">DIAS</text></svg>
+    <div><h2>Compra sem risco</h2><p>Você tem 30 dias a partir do recebimento para experimentar o seu Dinamic Run. Se não ficar satisfeito, é só falar com a gente e devolvemos o seu dinheiro.</p></div>
+  </div>
+</div></section>
+
+<section class="sec alt" id="faq"><div class="sec-in">
+  <h2>Perguntas frequentes</h2>
+  <p class="lead">Tire suas dúvidas antes de pedir.</p>
+  <div class="faq">
+    <details><summary>Qual tamanho devo escolher?</summary><p>Escolha o número que você já usa no dia a dia. Se costuma ficar entre dois números, ou tem o pé largo, escolha o maior. Veja a tabela de medidas acima do botão de compra.</p></details>
+    <details><summary>Serve para homem e para mulher?</summary><p>Sim. O Dinamic Run é unissex e vai do 33 ao 43.</p></details>
+    <details><summary>Serve para correr?</summary><p>Sim. Ele é leve e amortecido, feito para corrida e caminhada, e também vai muito bem na academia e no dia a dia.</p></details>
+    <details><summary>Preciso pagar o frete?</summary><p>Não. O frete é grátis para todo o Brasil.</p></details>
+    <details><summary>Como acompanho a entrega?</summary><p>Assim que o pedido é enviado, você recebe o código de rastreio por e-mail para acompanhar até a sua casa.</p></details>
+    <details><summary>Posso parcelar?</summary><p>Sim. Você pode pagar no Pix ou no cartão de crédito em até 12x.</p></details>
+    <details><summary>E se eu não gostar?</summary><p>Você tem 30 dias a partir do recebimento. Se não ficar satisfeito, é só pedir o reembolso.</p></details>
+  </div>
+</div></section>
+
+<section class="sec final"><div class="sec-in">
+  <img src="uso-2.webp" alt="" width="800" height="800" loading="lazy">
+  <h2>Garanta o seu <em>Dinamic Run</em></h2>
+  <p class="lead" style="margin-bottom:0">Frete grátis para todo o Brasil e 30 dias de garantia.</p>
+  <a class="btn" href="#comprar">ESCOLHER COR E TAMANHO<small>Pix ou cartão em até 12x</small></a>
+</div></section>
+</main>
+
+<footer class="rodape">
+  <p>Imagens meramente ilustrativas. Cores podem variar conforme a tela.</p>
+  <p>© <span id="ano">2026</span> Dinamic. Todos os direitos reservados.</p>
+</footer>
+
+<div class="barra" id="barra"><div class="b-txt"><span id="b-nome">1 par</span><b id="b-preco">R$ 197,00</b></div><a class="btn js-comprar" href="#" rel="nofollow">COMPRAR</a></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-t"><div class="modal-box">
+  <h3 id="modal-t">Tabela de medidas</h3>
+  <p>Meça o seu pé do calcanhar até a ponta do dedo maior, em pé, e compare com a tabela. Se ficar entre dois números, escolha o maior.</p>
+  <table><thead><tr><th>Tamanho BR</th><th>Comprimento do pé (aprox.)</th></tr></thead><tbody id="tab-med"></tbody></table>
+  <button type="button" id="fecha-tab">Entendi</button>
+</div></div>
+
+<script>
+/* ===== PREÇOS E LINKS DE CHECKOUT: troque aqui =====
+   url: link do checkout do kit. Se cada cor/tamanho tiver um link próprio,
+   preencha VARIANTES com a chave "kit|cor|tamanho", ex.: "kit1|verde|40". */
+var KITS = {
+  kit1: { nome: "1 par",   de: "379,90", vista: "197,00", parc: "21,32", off: "48% OFF", url: "" },
+  kit2: { nome: "2 pares", de: "759,80", vista: "297,00", parc: "32,14", off: "61% OFF", url: "" }
+};
+var VARIANTES = {};
+var TAMANHOS = [["33","21,6 cm"],["34","22,3 cm"],["35","23,0 cm"],["36","23,6 cm"],["37","24,3 cm"],["38","25,0 cm"],["39","25,6 cm"],["40","26,3 cm"],["41","27,0 cm"],["42","27,6 cm"],["43","28,3 cm"]];
+
+(function () {
+  var $ = function (s) { return document.querySelector(s); };
+  var params = window.location.search.slice(1);
+  var tams = $("#tams"), tab = $("#tab-med");
+  TAMANHOS.forEach(function (t) {
+    tams.insertAdjacentHTML("beforeend", '<label><input type="radio" name="tam" value="' + t[0] + '"><span>' + t[0] + '</span></label>');
+    tab.insertAdjacentHTML("beforeend", "<tr><td>" + t[0] + "</td><td>" + t[1] + "</td></tr>");
+  });
+  function val(n) { var e = document.querySelector('input[name="' + n + '"]:checked'); return e ? e.value : ""; }
+  function urlAtual() {
+    var kit = val("kit"), cor = val("cor"), tam = val("tam");
+    var u = VARIANTES[kit + "|" + cor + "|" + tam] || KITS[kit].url;
+    if (!u) return "";
+    var extra = "cor=" + encodeURIComponent(cor) + (tam ? "&tamanho=" + tam : "");
+    var q = [params, extra].filter(Boolean).join("&");
+    return u + (u.indexOf("?") === -1 ? "?" : "&") + q;
+  }
+  function aplicar() {
+    var k = KITS[val("kit")];
+    $("#p-de").textContent = "R$ " + k.de;
+    $("#p-por").textContent = "R$ " + k.vista;
+    $("#p-off").textContent = k.off;
+    $("#off-badge").textContent = "-" + k.off.replace(" OFF", "");
+    $("#p-parc").textContent = "12x de R$ " + k.parc;
+    $("#b-nome").textContent = k.nome + (val("tam") ? " · nº " + val("tam") : "");
+    $("#b-preco").textContent = "R$ " + k.vista;
+    var u = urlAtual() || "#";
+    document.querySelectorAll(".js-comprar").forEach(function (a) { a.href = u; });
+  }
+  function trocaFoto(src) {
+    $("#foto").src = src;
+    document.querySelectorAll("#thumbs button").forEach(function (b) { b.classList.toggle("on", b.dataset.src === src); });
+  }
+  document.querySelectorAll('input[name="cor"]').forEach(function (r) {
+    r.addEventListener("change", function () {
+      $("#cor-nome").textContent = r.dataset.nome;
+      $("#foto").alt = "Tênis Dinamic Run na cor " + r.dataset.nome.toLowerCase();
+      trocaFoto("" + r.value + ".webp");
+      aplicar();
+    });
+  });
+  document.querySelectorAll("#thumbs button").forEach(function (b) {
+    b.addEventListener("click", function () { trocaFoto(b.dataset.src); });
+  });
+  document.addEventListener("change", function (e) {
+    if (e.target.name === "tam") $("#aviso-tam").classList.remove("on");
+    if (e.target.name === "kit" || e.target.name === "tam") aplicar();
+  });
+  document.querySelectorAll(".js-comprar").forEach(function (a) {
+    a.addEventListener("click", function (e) {
+      if (!val("tam")) {
+        e.preventDefault();
+        $("#aviso-tam").classList.add("on");
+        $("#tams").scrollIntoView({ behavior: "smooth", block: "center" });
+        return;
+      }
+      if (a.getAttribute("href") === "#") e.preventDefault();
+    });
+  });
+  var modal = $("#modal");
+  $("#abre-tab").addEventListener("click", function (e) { e.preventDefault(); modal.classList.add("on"); });
+  $("#fecha-tab").addEventListener("click", function () { modal.classList.remove("on"); });
+  modal.addEventListener("click", function (e) { if (e.target === modal) modal.classList.remove("on"); });
+  aplicar();
+  var principal = $(".info .btn"), barra = $("#barra");
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(function (en) {
+      barra.classList.toggle("on", !en[0].isIntersecting && en[0].boundingClientRect.top < 0);
+    }).observe(principal);
+  }
+  $("#ano").textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
